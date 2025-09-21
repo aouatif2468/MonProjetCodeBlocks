@@ -1,0 +1,50 @@
+# depslib dependency file v1.0
+1757708756 source:c:\users\pc\desktop\c project\day 2\challenge 1.c
+	<stdio.h>
+	<stdlib.h>
+
+1757710028 source:c:\users\pc\desktop\c project\day 2\challenge 2.c
+	<stdio.h>
+	<stdlib.h>
+
+1757779282 source:c:\users\pc\desktop\c project\day 2\challenge 3.c
+	<stdio.h>
+	<stdlib.h>
+
+1757792377 source:c:\users\pc\desktop\c project\day 2\chanlenge 4.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+
+1757797483 source:c:\users\pc\desktop\c project\day 2\challange 5.c
+	<stdio.h>
+
+1757870603 source:c:\users\pc\desktop\c project\day 2\projet.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+
+1757872040 source:c:\users\pc\desktop\c project\day 2\chalang.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<locale.h>
+
+1757873548 source:c:\users\pc\desktop\c project\day 2\challange 7.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<locale.h>
+
+1757880718 source:c:\users\pc\desktop\c project\day 2\challange 8.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<locale.h>
+
+1757970202 source:c:\users\pc\desktop\c project\day 2\challange 9.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<locale.h>
+
